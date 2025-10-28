@@ -1,0 +1,6 @@
+html,
+body {
+  overflow: hidden; /* prevent scroll on mobile while drawing */
+}
+
+/*# sourceMappingURL=canvas.css.map */

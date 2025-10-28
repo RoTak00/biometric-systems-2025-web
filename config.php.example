@@ -1,0 +1,17 @@
+<?php
+
+$SITE_NAME = "Signature Detection Research";
+
+$HOST = 'http://bs2025.local';
+$IS_LOCAL = true;
+
+$PHP_DISPLAY_ERRORS = 1;
+$PHP_DISPLAY_STARTUP_ERRORS = 1;
+$PHP_ERROR_REPORTING = 1;
+
+$DEFAULT_TIMEZONE = "UTC";
+
+$MOBILE_LINK_SECRET = 'a-64-char-hex-string';
+$VERSION = '1.0.0';
+
+?>
