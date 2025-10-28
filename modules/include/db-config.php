@@ -18,4 +18,7 @@ $geo_data = json_decode($geo_data, true);
 $user_timezone = $geo_data['geoplugin_timezone'] ?? "UTC";
 
 
+$VERSION = '1.0.1';
+
+
 ?>

@@ -21,6 +21,8 @@ class CollectSignatureController extends BaseController
         $uaIsMobile = $this->model_collect_signature->isMobileUA();
         $preload_guid = null;
         if ($uaIsMobile) {
+
+
             // Mobile unlock params (from QR)
             $guid = $this->request->get['guid'] ?? null;
             $m = $this->request->get['m'] ?? null;
@@ -28,6 +30,18 @@ class CollectSignatureController extends BaseController
             $sig = $this->request->get['sig'] ?? null;
 
             $mobileUnlockOk = $this->model_collect_signature->isValidMobileUnlock($guid, $exp, $sig);
+
+
+            // check if the set cookie matches the guid 
+            if (isset($_COOKIE['guid'])) {
+                // remove the "mobile" from the cookie 
+                $guid = substr($_COOKIE['guid'], 0, -7);
+                if ($guid == $_COOKIE['guid']) {
+                    $this->response->redirect('collect/thankyou/id/' . $_COOKIE['guid']);
+                    return;
+                }
+            }
+
 
             if (!$mobileUnlockOk || $m != '1') {
                 $this->response->redirect('collect/signature/mobile_info');

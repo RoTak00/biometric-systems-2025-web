@@ -358,29 +358,6 @@ canvas {
   text-decoration: underline;
 }
 
-@media (prefers-color-scheme: dark) {
-  .qr-title {
-    color: #f1f1f1;
-  }
-  .qr-help {
-    color: #bbb;
-  }
-  .qr-box {
-    background: #1b1b1b;
-    border-color: #333;
-    box-shadow: 0 2px 10px rgba(255, 255, 255, 0.05);
-  }
-  .qr-box:hover {
-    background: #222;
-    box-shadow: 0 4px 14px rgba(255, 255, 255, 0.08);
-  }
-  .qr-url a {
-    color: #66b3ff;
-  }
-  .qr-url a:hover {
-    color: #99ccff;
-  }
-}
 .mobile-info {
   max-width: 900px;
   margin: 0 auto;
@@ -416,19 +393,6 @@ canvas {
   color: #111;
   word-break: break-all;
   letter-spacing: -1.5px;
-}
-
-@media (prefers-color-scheme: dark) {
-  .mobile-info {
-    color: #eee;
-  }
-  .mobile-info .url-box {
-    background: #1a1a1a;
-    border-color: #333;
-  }
-  .mobile-info .url {
-    color: #fff;
-  }
 }
 
 /*# sourceMappingURL=styles.css.map */
