@@ -35,8 +35,8 @@ class CollectSignatureController extends BaseController
             // check if the set cookie matches the guid 
             if (isset($_COOKIE['guid'])) {
                 // remove the "mobile" from the cookie 
-                $guid = substr($_COOKIE['guid'], 0, -7);
-                if ($guid == $_COOKIE['guid']) {
+                $cookie_guid = substr($_COOKIE['guid'], 0, -7);
+                if ($guid == $cookie_guid) {
                     $this->response->redirect('collect/thankyou/id/' . $_COOKIE['guid']);
                     return;
                 }
